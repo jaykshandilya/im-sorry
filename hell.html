@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Truly Sorry 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">💝 Forever Sorry</div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#message" class="nav-link">Message</a></li>
+                <li><a href="#memories" class="nav-link">Memories</a></li>
+                <li><a href="#promise" class="nav-link">Promise</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="stars"></div>
+        <div id="3d-container"></div>
+        <div class="hero-content">
+            <h1 class="title pixel-text">I'M SORRY</h1>
+            <p class="subtitle pixel-text">>>> FORGIVE ME <<<</p>
+            <div class="floating-hearts">
+                <span class="heart-float glitch">💕</span>
+                <span class="heart-float glitch">💖</span>
+                <span class="heart-float glitch">💗</span>
+            </div>
+            <button class="scroll-btn pixel-btn" onclick="scrollToSection('#message')">CONTINUE →</button>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message" class="message-section">
+        <div class="container">
+            <h2 class="pixel-text">[ WHAT I WANT YOU TO KNOW ]</h2>
+            <div class="message-grid">
+                <div class="message-card interactive-card">
+                    <div class="card-icon pixel-emoji">😔</div>
+                    <h3 class="pixel-text">ERROR: MY MISTAKES</h3>
+                    <p>I made a terrible mistake and I fully understand how much I've hurt you. I'm not making excuses—I was wrong, and I own that completely.</p>
+                </div>
+                <div class="message-card interactive-card">
+                    <div class="card-icon pixel-emoji">💔</div>
+                    <h3 class="pixel-text">PRIORITY: YOU</h3>
+                    <p>You deserve to be treated with respect and love. I failed to do that, and it breaks my heart knowing I caused you pain.</p>
+                </div>
+                <div class="message-card interactive-card">
+                    <div class="card-icon pixel-emoji">🌟</div>
+                    <h3 class="pixel-text">SYSTEM: LOVE</h3>
+                    <p>You are incredibly important to me. Without you, my world would be empty. I can't imagine my life without your presence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section id="memories" class="memories-section">
+        <div class="container">
+            <h2 class="pixel-text">[ MEMORY ARCHIVE ]</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h4>The Day We Met</h4>
+                        <p>Everything changed when I met you. You brought light into my life that I never knew was missing.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h4>Every Laugh We Shared</h4>
+                        <p>Those moments when we laugh together are the best moments of my life. Your smile is everything to me.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h4>The Future I See With You</h4>
+                        <p>I see so many beautiful moments ahead of us—if you give me the chance to make things right.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promise Section -->
+    <section id="promise" class="promise-section">
+        <div class="container">
+            <h2 class="pixel-text">[ PROMISES.EXE ]</h2>
+            <div class="promise-box">
+                <div class="promise-list">
+                    <div class="promise-item">
+                        <span class="check">✓</span>
+                        <p>I promise to listen to you and truly hear what you're saying</p>
+                    </div>
+                    <div class="promise-item">
+                        <span class="check">✓</span>
+                        <p>I promise to be more thoughtful and considerate of your feelings</p>
+                    </div>
+                    <div class="promise-item">
+                        <span class="check">✓</span>
+                        <p>I promise to work on myself and become a better person for you</p>
+                    </div>
+                    <div class="promise-item">
+                        <span class="check">✓</span>
+                        <p>I promise to never take you for granted again</p>
+                    </div>
+                    <div class="promise-item">
+                        <span class="check">✓</span>
+                        <p>I promise to cherish every moment with you</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Section -->
+    <section id="final" class="final-section">
+        <div class="container">
+            <h2 class="pixel-text">[ EXECUTE FORGIVENESS? ]</h2>
+            <p class="final-text pixel-text">>>> AWAITING RESPONSE <<<</p>
+            <div class="button-group">
+                <button class="btn btn-yes pixel-btn" onclick="yesClick()">YES [Y]</button>
+                <button class="btn btn-maybe pixel-btn" onclick="maybeClick()">WAIT [W]</button>
+                <button class="btn btn-no pixel-btn" onclick="noClick()">NO [N]</button>
+            </div>
+            <div class="response-message pixel-text" id="message"></div>
+        </div>
+    </section>
+
+    <!-- Background particles canvas -->
+    <canvas id="bg-canvas"></canvas>
+    <!-- Canvas for confetti -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
